@@ -1,19 +1,19 @@
 {
-  "period": "Nov 22\u2013Nov 28",
+  "period": "Nov 23\u2013Nov 29",
   "projects": [
     {
       "name": "neo-ide",
       "repository": "NeoKazuya/neo-ide",
       "description": "An IDE that keeps your agents, goals, and knowledge connected.",
-      "prs": 75,
-      "commits": 74
+      "prs": 68,
+      "commits": 68
     },
     {
       "name": "wing",
       "repository": "avis-wing/wing",
       "description": "Wearable Independence through Navigation Glasses (WING) \u2014 shared runtime, sensor interfaces, and streaming evaluation harness.",
       "prs": 27,
-      "commits": 29
+      "commits": 28
     },
     {
       "name": "corvid",
