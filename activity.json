@@ -1,40 +1,40 @@
 {
-  "period": "Nov 24\u2013Nov 30",
+  "period": "Nov 26\u2013Dec 2",
   "projects": [
+    {
+      "name": "Theorematic",
+      "repository": "NeoKazuya/Theorematic",
+      "description": "A self-evolving engine for mathematical discovery, built on Bend 2 and Lean 4.",
+      "prs": 47,
+      "commits": 194
+    },
     {
       "name": "neo-ide",
       "repository": "NeoKazuya/neo-ide",
       "description": "An IDE that keeps your agents, goals, and knowledge connected.",
-      "prs": 30,
-      "commits": 30
+      "prs": 23,
+      "commits": 23
     },
     {
       "name": "wing",
       "repository": "avis-wing/wing",
       "description": "Wearable Independence through Navigation Glasses (WING) \u2014 shared runtime, sensor interfaces, and streaming evaluation harness.",
-      "prs": 20,
-      "commits": 20
-    },
-    {
-      "name": "Theorematic",
-      "repository": "NeoKazuya/Theorematic",
-      "description": "A self-evolving engine for mathematical discovery, built on Bend 2 and Lean 4.",
-      "prs": 14,
-      "commits": 38
+      "prs": 6,
+      "commits": 6
     },
     {
       "name": "corvid",
       "repository": "avis-wing/corvid",
       "description": "Unified 4D metric-semantic spatial memory and corridor-graph navigation for wearable glasses.",
-      "prs": 5,
-      "commits": 5
+      "prs": 2,
+      "commits": 2
     },
     {
       "name": "tern",
       "repository": "avis-wing/tern",
       "description": "Real-time local clearance mapping with loop-closed episodic visual memory for wearable navigation.",
-      "prs": 4,
-      "commits": 4
+      "prs": 2,
+      "commits": 2
     }
   ]
 }
