@@ -1,5 +1,5 @@
 {
-  "period": "Nov 26\u2013Dec 2",
+  "period": "Nov 27\u2013Dec 3",
   "projects": [
     {
       "name": "Theorematic",
@@ -19,8 +19,15 @@
       "name": "wing",
       "repository": "avis-wing/wing",
       "description": "Wearable Independence through Navigation Glasses (WING) \u2014 shared runtime, sensor interfaces, and streaming evaluation harness.",
-      "prs": 6,
-      "commits": 6
+      "prs": 5,
+      "commits": 5
+    },
+    {
+      "name": "leaps-in-bounds",
+      "repository": "daniel-munro/leaps-in-bounds",
+      "description": "Repository of progress on mathematical unknowns",
+      "prs": 4,
+      "commits": 4
     },
     {
       "name": "corvid",
