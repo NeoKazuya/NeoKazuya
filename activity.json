@@ -1,5 +1,5 @@
 {
-  "period": "Nov 28\u2013Dec 4",
+  "period": "Nov 29\u2013Dec 5",
   "projects": [
     {
       "name": "Theorematic",
@@ -12,15 +12,15 @@
       "name": "neo-ide",
       "repository": "NeoKazuya/neo-ide",
       "description": "An IDE that keeps your agents, goals, and knowledge connected.",
-      "prs": 23,
-      "commits": 23
+      "prs": 17,
+      "commits": 17
     },
     {
       "name": "wing",
       "repository": "avis-wing/wing",
       "description": "Wearable Independence through Navigation Glasses (WING) \u2014 shared runtime, sensor interfaces, and streaming evaluation harness.",
-      "prs": 7,
-      "commits": 7
+      "prs": 9,
+      "commits": 9
     },
     {
       "name": "corvid",

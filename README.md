@@ -1,5 +1,5 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
-  <img alt="Last 7 days (Nov 28–Dec 4): 89 merged PRs, 236 default-branch commits across 6 active projects. Includes contributions to public and private repositories. Top projects by merged PRs: Theorematic, neo-ide, wing." src="assets/activity-dark.svg" width="710">
+  <img alt="Last 7 days (Nov 29–Dec 5): 85 merged PRs, 232 default-branch commits across 6 active projects. Includes contributions to public and private repositories. Top projects by merged PRs: Theorematic, neo-ide, wing." src="assets/activity-dark.svg" width="710">
 </picture>
