@@ -1,13 +1,6 @@
 {
-  "period": "Dec 1\u2013Dec 7",
+  "period": "Dec 2\u2013Dec 8",
   "projects": [
-    {
-      "name": "Theorematic",
-      "repository": "NeoKazuya/Theorematic",
-      "description": "A self-evolving engine for mathematical discovery, built on Bend 2 and Lean 4.",
-      "prs": 33,
-      "commits": 151
-    },
     {
       "name": "neo-ide",
       "repository": "NeoKazuya/neo-ide",
@@ -19,27 +12,34 @@
       "name": "wing",
       "repository": "avis-wing/wing",
       "description": "Wearable Independence through Navigation Glasses (WING) \u2014 shared runtime, sensor interfaces, and streaming evaluation harness.",
-      "prs": 12,
-      "commits": 12
+      "prs": 7,
+      "commits": 7
     },
     {
       "name": "tern",
       "repository": "avis-wing/tern",
       "description": "Real-time local clearance mapping with loop-closed episodic visual memory for wearable navigation.",
-      "prs": 7,
-      "commits": 7
+      "prs": 5,
+      "commits": 5
     },
     {
       "name": "corvid",
       "repository": "avis-wing/corvid",
       "description": "Unified 4D metric-semantic spatial memory and corridor-graph navigation for wearable glasses.",
-      "prs": 6,
-      "commits": 6
+      "prs": 4,
+      "commits": 4
     },
     {
       "name": "leaps-in-bounds",
       "repository": "daniel-munro/leaps-in-bounds",
       "description": "Repository of progress on mathematical unknowns",
+      "prs": 4,
+      "commits": 4
+    },
+    {
+      "name": "Theorematic",
+      "repository": "NeoKazuya/Theorematic",
+      "description": "A self-evolving engine for mathematical discovery, built on Bend 2 and Lean 4.",
       "prs": 4,
       "commits": 4
     }
