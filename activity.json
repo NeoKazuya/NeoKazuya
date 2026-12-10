@@ -1,5 +1,5 @@
 {
-  "period": "Dec 2\u2013Dec 8",
+  "period": "Dec 3\u2013Dec 9",
   "projects": [
     {
       "name": "neo-ide",
@@ -26,20 +26,6 @@
       "name": "corvid",
       "repository": "avis-wing/corvid",
       "description": "Unified 4D metric-semantic spatial memory and corridor-graph navigation for wearable glasses.",
-      "prs": 4,
-      "commits": 4
-    },
-    {
-      "name": "leaps-in-bounds",
-      "repository": "daniel-munro/leaps-in-bounds",
-      "description": "Repository of progress on mathematical unknowns",
-      "prs": 4,
-      "commits": 4
-    },
-    {
-      "name": "Theorematic",
-      "repository": "NeoKazuya/Theorematic",
-      "description": "A self-evolving engine for mathematical discovery, built on Bend 2 and Lean 4.",
       "prs": 4,
       "commits": 4
     }
