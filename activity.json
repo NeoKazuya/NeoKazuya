@@ -1,33 +1,33 @@
 {
-  "period": "Dec 4\u2013Dec 10",
+  "period": "Dec 5\u2013Dec 11",
   "projects": [
     {
       "name": "neo-ide",
       "repository": "NeoKazuya/neo-ide",
       "description": "An IDE that keeps your agents, goals, and knowledge connected.",
-      "prs": 16,
-      "commits": 16
-    },
-    {
-      "name": "wing",
-      "repository": "avis-wing/wing",
-      "description": "Wearable Independence through Navigation Glasses (WING) \u2014 shared runtime, sensor interfaces, and streaming evaluation harness.",
-      "prs": 7,
-      "commits": 7
+      "prs": 28,
+      "commits": 28
     },
     {
       "name": "tern",
       "repository": "avis-wing/tern",
       "description": "Real-time local clearance mapping with loop-closed episodic visual memory for wearable navigation.",
-      "prs": 5,
-      "commits": 5
+      "prs": 3,
+      "commits": 3
+    },
+    {
+      "name": "wing",
+      "repository": "avis-wing/wing",
+      "description": "Wearable Independence through Navigation Glasses (WING) \u2014 shared runtime, sensor interfaces, and streaming evaluation harness.",
+      "prs": 3,
+      "commits": 3
     },
     {
       "name": "corvid",
       "repository": "avis-wing/corvid",
       "description": "Unified 4D metric-semantic spatial memory and corridor-graph navigation for wearable glasses.",
-      "prs": 4,
-      "commits": 4
+      "prs": 2,
+      "commits": 2
     }
   ]
 }
