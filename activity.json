@@ -1,5 +1,5 @@
 {
-  "period": "Dec 9\u2013Dec 15",
+  "period": "Dec 10\u2013Dec 16",
   "projects": [
     {
       "name": "Theorematic",
@@ -12,8 +12,8 @@
       "name": "neo-ide",
       "repository": "NeoKazuya/neo-ide",
       "description": "An IDE that keeps your agents, goals, and knowledge connected.",
-      "prs": 39,
-      "commits": 42
+      "prs": 44,
+      "commits": 47
     },
     {
       "name": "vis-aria-depth",
