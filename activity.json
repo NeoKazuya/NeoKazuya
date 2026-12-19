@@ -1,19 +1,12 @@
 {
-  "period": "Dec 12\u2013Dec 18",
+  "period": "Dec 13\u2013Dec 19",
   "projects": [
     {
       "name": "neo-ide",
       "repository": "NeoKazuya/neo-ide",
       "description": "An IDE that keeps your agents, goals, and knowledge connected.",
-      "prs": 67,
-      "commits": 70
-    },
-    {
-      "name": "Theorematic",
-      "repository": "NeoKazuya/Theorematic",
-      "description": "A self-evolving engine for mathematical discovery, built on Bend 2 and Lean 4.",
-      "prs": 52,
-      "commits": 386
+      "prs": 43,
+      "commits": 46
     },
     {
       "name": "vis-aria-depth",
