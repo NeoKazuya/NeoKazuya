@@ -1,12 +1,19 @@
 {
-  "period": "Dec 13\u2013Dec 19",
+  "period": "Dec 14\u2013Dec 20",
   "projects": [
     {
       "name": "neo-ide",
       "repository": "NeoKazuya/neo-ide",
       "description": "An IDE that keeps your agents, goals, and knowledge connected.",
-      "prs": 43,
-      "commits": 46
+      "prs": 45,
+      "commits": 48
+    },
+    {
+      "name": "kestrel",
+      "repository": "avis-wing/kestrel",
+      "description": "Map-free egocentric perception, metric safety envelope, and visual-policy steering for wearable navigation.",
+      "prs": 3,
+      "commits": 4
     },
     {
       "name": "vis-aria-depth",
@@ -14,6 +21,13 @@
       "description": "Aria 2 Depth Mapping for VIS Lab",
       "prs": 1,
       "commits": 2
+    },
+    {
+      "name": "wing",
+      "repository": "avis-wing/wing",
+      "description": "Wearable Independence through Navigation Glasses (WING) \u2014 shared runtime, sensor interfaces, and streaming evaluation harness.",
+      "prs": 1,
+      "commits": 1
     }
   ]
 }
