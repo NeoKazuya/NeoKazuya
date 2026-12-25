@@ -1,5 +1,5 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/activity-light.svg">
-  <img alt="Last 7 days (Dec 18–Dec 24): 36 merged PRs, 37 default-branch commits across 3 active projects. Includes contributions to public and private repositories. Top projects by merged PRs: neo-ide, kestrel, wing." src="assets/activity-dark.svg" width="710">
+  <img alt="Last 7 days (Dec 19–Dec 25): 28 merged PRs, 29 default-branch commits across 3 active projects. Includes contributions to public and private repositories. Top projects by merged PRs: neo-ide, kestrel, wing." src="assets/activity-dark.svg" width="710">
 </picture>

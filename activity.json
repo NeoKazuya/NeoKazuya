@@ -1,12 +1,12 @@
 {
-  "period": "Dec 18\u2013Dec 24",
+  "period": "Dec 19\u2013Dec 25",
   "projects": [
     {
       "name": "neo-ide",
       "repository": "NeoKazuya/neo-ide",
       "description": "An IDE that keeps your agents, goals, and knowledge connected.",
-      "prs": 20,
-      "commits": 20
+      "prs": 12,
+      "commits": 12
     },
     {
       "name": "kestrel",
