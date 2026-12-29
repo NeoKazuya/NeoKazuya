@@ -1,5 +1,5 @@
 {
-  "period": "Dec 22\u2013Dec 28",
+  "period": "Dec 23\u2013Dec 29",
   "projects": [
     {
       "name": "neo-ide",
@@ -12,15 +12,15 @@
       "name": "kestrel",
       "repository": "avis-wing/kestrel",
       "description": "Map-free egocentric perception, metric safety envelope, and visual-policy steering for wearable navigation.",
-      "prs": 8,
-      "commits": 8
+      "prs": 3,
+      "commits": 3
     },
     {
       "name": "wing",
       "repository": "avis-wing/wing",
       "description": "Wearable Independence through Navigation Glasses (WING) \u2014 shared runtime, sensor interfaces, and streaming evaluation harness.",
-      "prs": 4,
-      "commits": 4
+      "prs": 2,
+      "commits": 2
     }
   ]
 }
