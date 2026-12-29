@@ -1,26 +1,26 @@
 {
-  "period": "Dec 21\u2013Dec 27",
+  "period": "Dec 22\u2013Dec 28",
   "projects": [
-    {
-      "name": "kestrel",
-      "repository": "avis-wing/kestrel",
-      "description": "Map-free egocentric perception, metric safety envelope, and visual-policy steering for wearable navigation.",
-      "prs": 10,
-      "commits": 10
-    },
     {
       "name": "neo-ide",
       "repository": "NeoKazuya/neo-ide",
       "description": "An IDE that keeps your agents, goals, and knowledge connected.",
-      "prs": 10,
-      "commits": 10
+      "prs": 20,
+      "commits": 20
+    },
+    {
+      "name": "kestrel",
+      "repository": "avis-wing/kestrel",
+      "description": "Map-free egocentric perception, metric safety envelope, and visual-policy steering for wearable navigation.",
+      "prs": 8,
+      "commits": 8
     },
     {
       "name": "wing",
       "repository": "avis-wing/wing",
       "description": "Wearable Independence through Navigation Glasses (WING) \u2014 shared runtime, sensor interfaces, and streaming evaluation harness.",
-      "prs": 6,
-      "commits": 6
+      "prs": 4,
+      "commits": 4
     }
   ]
 }
