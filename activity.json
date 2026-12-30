@@ -1,19 +1,19 @@
 {
-  "period": "Dec 23\u2013Dec 29",
+  "period": "Dec 24\u2013Dec 30",
   "projects": [
     {
       "name": "neo-ide",
       "repository": "NeoKazuya/neo-ide",
       "description": "An IDE that keeps your agents, goals, and knowledge connected.",
-      "prs": 20,
-      "commits": 20
+      "prs": 39,
+      "commits": 39
     },
     {
       "name": "kestrel",
       "repository": "avis-wing/kestrel",
       "description": "Map-free egocentric perception, metric safety envelope, and visual-policy steering for wearable navigation.",
-      "prs": 3,
-      "commits": 3
+      "prs": 2,
+      "commits": 2
     },
     {
       "name": "wing",
